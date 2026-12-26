@@ -12,6 +12,6 @@ I'm a developer from Nepal passionate about building web applications, solving p
 - 📫 Portfolio: [basantbhatt.com.np](https://basantbhatt.com.np)
 
 ### Let's Connect
-- GitHub: [@basantbht](https://github.com/basantbht)
+- 📧 Email: [bhattbasant012@gmail.com](mailto:bhattbasant012@gmail.com)
 
 *Always learning, building, and improving. 🚀*
