@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Basant Bhatt 👋
 
-<!--
-**basantbht/basantbht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineer | Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a developer from Nepal passionate about building web applications, solving problems, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on full-stack web applications.
+- 🌱 Learning Node.js, Express.js, TypeScript, and System Design.
+- 💻 Interested in Backend Development and Full-Stack Engineering.
+- 🛠️ Tech Stack: JavaScript, TypeScript, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL.
+- 🤝 Open to collaborations and interesting projects.
+- 📫 Portfolio: [basantbhatt.com.np](https://basantbhatt.com.np)
+
+### Let's Connect
+- GitHub: [@basantbht](https://github.com/basantbht)
+
+*Always learning, building, and improving. 🚀*
